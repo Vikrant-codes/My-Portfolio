@@ -12,4 +12,4 @@ This is my **personal portfolio website** showcasing my skills, projects, and ex
 
 ## 🌐 Live Demo
 
-👉 [View Portfolio](#https://my-portfolioo-1.netlify.app/)
+👉 [View Portfolio](#https://my-portfolioo-1.netlify.app)
